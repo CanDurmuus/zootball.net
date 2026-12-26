@@ -228,6 +228,16 @@ footer a { color:#fff; }
 .socials.small { margin:0 0 14px; gap:8px; }
 .socials.small .soc { font-size:13px; padding:6px 13px; box-shadow:0 3px 0 rgba(0,0,0,.3); }
 
+/* ---------- Davet linki sayfası (/i/) ---------- */
+main.invite { max-width:560px; text-align:center; }
+main.invite [hidden] { display:none; }
+.inv-art { width:96px; height:auto; margin-top:4px; }
+.inv-label { margin:18px 0 6px; font-weight:700; }
+.inv-code { font-family:"Titan One",sans-serif; font-size:clamp(30px,9vw,46px); letter-spacing:3px; color:#fff; background:var(--navy);
+            border:4px solid var(--gold); border-radius:20px; padding:10px 26px; cursor:pointer; }
+.inv-note { font-size:14px; opacity:.75; margin:8px 0 0; }
+main.invite ol.inv-steps { text-align:left; max-width:420px; margin:22px auto; }
+
 .hero { background-image:url(assets/hero_bg.jpg); }
 .vs { background-image:url(assets/vs_bg.jpg); }
 .rewards { background:url(assets/loot_bg.jpg) center/cover; }

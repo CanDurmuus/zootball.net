@@ -23,7 +23,7 @@
 <main class="doc">
 <p class="switch"><a href="gizlilik.html">Türkçe</a></p>
 <h1>ZOOTBALL PRIVACY POLICY</h1>
-<p>Last updated: December 19, 2026</p>
+<p>Last updated: December 26, 2026</p>
 <h2>1. Introduction</h2>
 <p>This Privacy Policy explains how Bahattin Can Durmuş ("ZootBall", "we", "us", "our") collects, uses, shares and protects your personal data when you use the ZootBall mobile game, the in-game store, our website and all related services (the "Services").</p>
 <p>This policy supplements our Terms of Service and the notices we show inside the game. It also serves as the information notice under Article 10 of the Turkish Personal Data Protection Law No. 6698 ("KVKK"). For players in the European Economic Area, the United Kingdom and Switzerland, the General Data Protection Regulation ("GDPR") has also been taken into account.</p>
@@ -43,18 +43,20 @@
 <ul>
 <li>Identifiers: the player ID and device ID created when you first open the game and, if you allow it, the advertising ID (IDFA / Google Advertising ID).</li>
 <li>Device and connection information: device model, operating system version, language, time zone, IP address and network type.</li>
-<li>Game data: level, characters, in-game currencies, match results and statistics, league and mission progress, friend list, settings.</li>
-<li>Purchase records: the product you bought, the date and the transaction number given by the store. Your card or payment details are processed by Apple or Google and never reach us.</li>
+<li>Game data: level, characters, in-game currencies, match results and statistics, league and mission progress, friend list, online status, settings.</li>
+<li>Purchase records: the product you bought, the date and the transaction number given by the store. Your card or payment details are processed by Apple or Google and never reach us. The Unity purchasing tool used by the game sends Unity statistics about store connections and purchases, together with an installation ID, device information and transaction information.</li>
+<li>Invite data: the invite code assigned to you, the match with the player who invited you if you joined with an invite code, and how many of your friends reached level 3. The inviting player only sees the number. You choose whether to share the link through WhatsApp, Facebook or another app; we do not access your contacts.</li>
 <li>Usage and error information: which screens you open, session length, crash and performance logs.</li>
 <li>Notification information: whether you allowed notifications and, if so, the notification token of your device needed to send them.</li>
-<li>Safety records: reports you make or that are made about you, and the players you block.</li>
+<li>Safety records: reports you make or that are made about you (player IDs of the reporter and the reported player, the reported player's name, the reason, the reported message or name, the time) and the players you block. Reports are sent to our server and reviewed by us.</li>
 <li>Consent records: which version of this policy and of the Terms of Service you accepted, and when.</li>
 </ul>
-<p>Our advertising partners may use your advertising ID and your interactions with ads to show ads that may interest you. You can turn this off in your device settings (see Section 10); doing so does not remove ads, it only stops them from being chosen for you.</p>
+<p>Our advertising partners may use your advertising ID and your interactions with ads to show ads that may interest you. We ask for your permission first, and you can withdraw it at any time (see Section 10). Refusing or withdrawing it does not remove ads, it only stops them from being chosen for you.</p>
 <h2>3. How and Why Do We Use Your Data?</h2>
 <ul>
 <li>To run the game, save your progress and carry it between devices.</li>
 <li>To provide multiplayer matches, matchmaking, teams, friends and chat features.</li>
+<li>To count friend invites, give invite rewards and prevent abuse.</li>
 <li>To deliver and verify in-game purchases.</li>
 <li>To show rewarded ads and give you the reward for an ad you watched.</li>
 <li>If you allowed it, to send notifications such as energy refilled, chest ready or team invitation.</li>
@@ -75,16 +77,17 @@
 <p>We do not sell your data. We do not share it with third parties for their own direct marketing without your consent. We share it only in the following cases:</p>
 <ul>
 <li>Our service providers: the companies listed below that work on our behalf and on our instructions.</li>
-<li>Other players: your player name, avatar, flag, level, match statistics, team information and the messages you write in team chat can be seen by other players.</li>
+<li>Other players: your player name, avatar, flag, level, characters, league, match statistics, team information and the messages you write in team chat can be seen by other players. Players can find you by searching for your player name, see your profile card with this information and send you a friend request. Your friends can also see whether you are online or in a match. For this reason we recommend that you do not use your real name or contact details as your player name. You can block a player; if you delete your account, your public profile is deleted too.</li>
 <li>Corporate transactions: in a merger, transfer, acquisition or sale of assets, your data may be transferred to the new owner together with the protections in this policy.</li>
 <li>Legal requirements and protection of rights: with courts and public authorities when required by law; and when needed to prevent fraud and to protect the safety and rights of our players and of us.</li>
 </ul>
 <p>Our service providers:</p>
 <ul>
-<li>Unity Technologies (Unity Gaming Services): player identity, matchmaking, lobby, server connection and storage of game data.</li>
+<li>Unity Technologies (Unity Gaming Services, Unity purchasing tool): player identity, matchmaking, lobby, server connection, friend list and online status, player search by name, invite code matches, storage of game data and reports, purchase statistics.</li>
 <li>Apple (App Store, Game Center): in-app purchases, store sign-in and notifications.</li>
 <li>Google (Google Play, Google Play Games, Firebase Cloud Messaging): in-app purchases, store sign-in and notifications.</li>
 <li>Unity LevelPlay (Unity Technologies; ironSource and Unity Ads networks) and Google AdMob (Google): showing rewarded ads. These services process device information such as the advertising ID under their own privacy policies.</li>
+<li>GitHub (GitHub Pages): hosting of our website. When you open the site, GitHub processes your IP address and browser information.</li>
 </ul>
 <p>The privacy policies of these companies also apply. Third-party websites you visit through links in the game are not covered by this policy.</p>
 <h2>5. How Long Do We Keep Your Data?</h2>
@@ -97,9 +100,16 @@
 </ul>
 <h2>6. Security and International Transfers</h2>
 <p>We take reasonable technical and organizational measures to protect your data, such as encrypted connections (SSL/TLS), access restrictions and the security measures of our service providers. However, no method of transmission over the internet is 100% secure. You are responsible for the security of the Apple or Google account you link to your account.</p>
-<p>The servers of our service providers may be located outside Turkey (e.g. in the USA and the European Union). Your data may therefore be transferred abroad. Such transfers are made in accordance with Article 9 of KVKK and the applicable law, with standard contractual clauses or your explicit consent where required. You can write to us for details.</p>
+<p>The servers of our service providers are located outside Turkey. When you use the game, your data is transferred abroad:</p>
+<ul>
+<li>Unity Technologies: player ID, game data, reports, purchase statistics and advertising data. Unity lists the USA, the European Union (Germany, Belgium), Singapore, Taiwan, Australia, Brazil and Israel among its processing locations; current list: unity.com/legal/subprocessors</li>
+<li>Google: store sign-in, purchases and advertising data (USA and other countries where Google operates).</li>
+<li>Apple: store sign-in, purchases and notifications (USA and other countries where Apple operates).</li>
+<li>GitHub: connection information when you visit our website (USA).</li>
+</ul>
+<p>Such transfers are made in accordance with Article 9 of KVKK and the applicable law, with standard contractual clauses or your explicit consent where required. You can write to us for details.</p>
 <h2>7. Deleting Your Account and Data</h2>
-<p>You can delete your account inside the game: Settings &gt; My Account &gt; Delete My Account. Deletion cannot be undone; your progress, characters and the in-game items you bought are lost permanently.</p>
+<p>You can delete your account inside the game: Settings &gt; My Account &gt; Delete Account. Deletion cannot be undone; your progress, characters and the in-game items you bought are lost permanently.</p>
 <p>If you cannot access the game, you can send your deletion request to <a href="mailto:support@zootball.net">support@zootball.net</a> or through the <a href="https://zootball.net/delete-account.html">https://zootball.net/delete-account.html</a> page. Please include your player ID (Settings &gt; My Account). We may ask for additional information to verify that the account belongs to you.</p>
 <h2>8. Children</h2>
 <p>The game is not directed to people under 18. We ask for your date of birth at first launch; people under 18 cannot enter the game and we do not knowingly collect personal data from them.</p>
@@ -120,13 +130,13 @@
 <p>You can send your requests to <a href="mailto:support@zootball.net.">support@zootball.net.</a> We may ask for information to verify your identity. Your request will be answered free of charge within 30 days at the latest. If you are not satisfied with our answer, you can complain to the Turkish Personal Data Protection Authority (or the data protection authority in your country).</p>
 <h2>10. Advertising, Tracking and Notification Choices</h2>
 <ul>
-<li>iOS: in Settings &gt; Privacy &amp; Security &gt; Tracking you can refuse to let apps track you.</li>
-<li>Android: in Settings &gt; Google &gt; Ads you can reset or delete your advertising ID.</li>
-<li>European Economic Area, United Kingdom and Switzerland: you give or refuse your advertising consent in the consent window the game shows at first launch; you can change your decision later in Settings &gt; Agreements &gt; Ad Privacy.</li>
+<li>iOS: permission for personalized ads is requested through the iPhone tracking prompt. You can change your decision later in iPhone Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+<li>Android (Turkey and other countries not listed below): permission for personalized ads is requested in a separate window inside the game. If you refuse, our advertising partners are told that you did not give permission. You can change your decision in Settings &gt; Terms &gt; Ad Privacy. You can also reset or delete your advertising ID in your device's Settings &gt; Google &gt; Ads.</li>
+<li>European Economic Area, United Kingdom and Switzerland: you give or refuse your advertising consent in the consent window the game shows at first launch; you can change your decision later in Settings &gt; Terms &gt; Ad Privacy.</li>
 <li>Notifications: you can turn them off at any time in your device's Settings &gt; Notifications.</li>
 </ul>
 <h2>11. Changes to This Policy</h2>
-<p>We may update this policy from time to time. For significant changes we will inform you inside the game and, where needed, ask for your consent again. The current version is always available in Settings &gt; Agreements.</p>
+<p>We may update this policy from time to time. For significant changes we will inform you inside the game and, where needed, ask for your consent again. The current version is always available in Settings &gt; Terms.</p>
 <h2>12. Contact</h2>
 <p>For questions and requests: <a href="mailto:support@zootball.net">support@zootball.net</a><br>Bahattin Can Durmuş</p>
 </main>

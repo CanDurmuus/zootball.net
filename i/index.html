@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join my ZootBall squad!</title>
+<meta name="description" content="Fast, fun 3v3 football. Tap to get your invite code and join the squad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/favicon.png">
+<meta property="og:title" content="Join my ZootBall squad!">
+<meta property="og:description" content="Fast, fun 3v3 football. Tap to get your invite code and join the squad.">
+<meta property="og:image" content="https://zootball.net/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="top"><a class="brand" href="../index.html">ZootBall</a>
+<nav><a href="../index.html#features">Game</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../tr.html" class="lang">TR</a></nav></header>
+<main class="doc invite">
+
+<img class="inv-art" src="../assets/ic_ball.webp" alt="">
+<h1 data-tr="Takıma davetlisin!">You're invited to the squad!</h1>
+<p data-tr="Arkadaşın seni ZootBall'a çağırıyor: 3'e 3, hızlı ve eğlenceli futbol.">Your friend wants you in ZootBall: fast, fun 3v3 football.</p>
+<div id="inv" hidden>
+<p class="inv-label" data-tr="Davet kodun">Your invite code</p>
+<button class="inv-code" id="code" type="button" aria-label="Copy invite code"></button>
+<p class="inv-note" id="note" data-tr="Kopyalamak için koda dokun">Tap the code to copy it</p>
+</div>
+<ol class="inv-steps">
+<li data-tr="ZootBall'u indir ve aç.">Download and open ZootBall.</li>
+<li data-tr="Bu sayfaya dönüp &quot;Oyunu aç&quot;a dokun ya da kodu Sosyal &gt; Davet Et bölümüne yaz.">Come back and tap "Open the game", or enter the code in Social &gt; Invite.</li>
+<li data-tr="3. seviyeye ulaş, arkadaşın yolda ilerlesin!">Reach level 3 to move your friend along the road!</li>
+</ol>
+<p class="soon"><span data-tr='Çok yakında iOS ve Android&#39;de'>Coming soon to iOS &amp; Android</span></p>
+<p><a class="gbtn" id="open" href="zootball://" data-tr="Oyunu aç" hidden>Open the game</a></p>
+<p class="inv-note">18+</p>
+<script>
+(function () {
+  var tr = (navigator.language || "").toLowerCase().indexOf("tr") === 0;
+  if (tr) { document.documentElement.lang = "tr"; document.querySelectorAll("[data-tr]").forEach(function (e) { e.textContent = e.getAttribute("data-tr"); }); }
+  var c = (new URLSearchParams(location.search).get("c") || "").toUpperCase();
+  if (!/^ZB[A-Z0-9]{6}$/.test(c)) return;
+  var code = document.getElementById("code"), note = document.getElementById("note"), open = document.getElementById("open");
+  code.textContent = c; document.getElementById("inv").hidden = false;
+  open.href = "zootball://i/" + c; open.hidden = false;
+  code.onclick = function () {
+    if (navigator.clipboard) navigator.clipboard.writeText(c).then(function () { note.textContent = tr ? "Kopyalandı!" : "Copied!"; }, function () {});
+  };
+})();
+</script>
+
+</main>
+<footer>
+<div class="socials small"><a class="soc soc-instagram" href="https://www.instagram.com/zootballgame/" target="_blank" rel="noopener me">Instagram</a><a class="soc soc-tiktok" href="https://www.tiktok.com/@zootballgame" target="_blank" rel="noopener me">TikTok</a><a class="soc soc-youtube" href="https://www.youtube.com/@ZootBallGame" target="_blank" rel="noopener me">YouTube</a><a class="soc soc-x" href="https://x.com/ZootBallGame" target="_blank" rel="noopener me">X</a><a class="soc soc-facebook" href="https://www.facebook.com/share/1Drgk3crie/" target="_blank" rel="noopener me">Facebook</a><a class="soc soc-discord" href="https://discord.gg/k3zYN8jNCp" target="_blank" rel="noopener me">Discord</a><a class="soc soc-reddit" href="https://www.reddit.com/r/ZootBall" target="_blank" rel="noopener me">Reddit</a><a class="soc soc-linkedin" href="https://www.linkedin.com/company/zootball/" target="_blank" rel="noopener me">LinkedIn</a></div>
+<p>© 2026 Bahattin Can Durmuş · <a href="mailto:support@zootball.net">support@zootball.net</a></p>
+</footer>
+</body>
+</html>
